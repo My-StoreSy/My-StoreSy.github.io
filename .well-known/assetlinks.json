@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.my_storesy.twa",
+        "sha256_cert_fingerprints": ["79:31:63:D5:99:62:F9:7F:40:8D:BC:0C:E6:9E:58:79:6D:A6:9D:EE:B1:F3:CF:49:C7:FF:FD:FB:35:65:41:3F"]
+      }
+    }]
